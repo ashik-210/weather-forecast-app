@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <h1>The Weather Broadcaster</h1>
+            <div class="search-wrapper">
+                <!-- Search -->
+                <div class="search-box">
+                    <input type="text" id="input" placeholder="Enter city name..." aria-label="Enter city name">
+                    <div id="suggestions"></div>
+                    <button id="sbtn">Search</button>
+                </div>
+            </div>
+
+            <!-- Location Button -->
+            <button id="location-btn">📍 Use My Location</button>
+
+            <!-- Weather Card -->
+            <div class="weather-card">
+                <img id="weather-icon" src="" alt="Weather Icon">
+
+                <h2 id="city-name">City Name</h2>
+
+                <h3 id="temperature">--°C</h3>
+
+                <p id="description">Weather Description</p>
+
+                <div class="weather-info">
+                    <p id="humidity">Humidity: --%</p>
+                    <p id="wind-speed">Wind: -- km/h</p>
+                    <p id="feels-like">Feels Like: --°C</p>
+                    <p id="country">Country: --</p>
+                    <p id="pressure">Pressure: -- hPa</p>
+                    <p id="visibility">Visibility: -- km</p>
+                    <p id="sunrise">Sunrise: --</p>
+                    <p id="sunset">Sunset: --</p>
+                </div>
+            </div>
+
+            <div class="aqi-card">
+                <h2>Air Quality</h2>
+
+                <p id="aqi">AQI: --</p>
+                <p id="pm25">PM2.5: --</p>
+                <p id="pm10">PM10: --</p>
+            </div>
+
+            <div id="hourly-container">
+                <h2>Today's Hourly Forecast</h2>
+
+                <div id="hourly-cards"></div>
+            </div>
+
+            <div id="forecast-container">
+                <h2>5-Day Forecast</h2>
+
+                <div id="forecast-cards"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

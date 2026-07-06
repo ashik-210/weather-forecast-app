@@ -1,0 +1,402 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #E27396, #EA9AB2, #6D597A);
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 500px;
+    max-width: 95%;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .25);
+}
+
+
+.container h1 {
+    color: white;
+    margin-bottom: 1.8rem;
+    font-size: 2rem;
+}
+
+#weather-icon {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 10px;
+    display: block;
+    object-fit: contain;
+}
+
+
+
+#location-btn {
+    width: 100%;
+    margin-bottom: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #0790ac;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#location-btn:hover {
+    background: #152192;
+    transform: translateY(-2px);
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+
+
+.search-box input {
+    flex: 1;
+    padding: 14px 18px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    font-size: 1rem;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    background: #4F46E5;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-box input::placeholder {
+    color: #777;
+}
+
+.search-box button:hover,
+#location-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .2);
+}
+
+.weather-card {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#city-name {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+#temperature {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+#description {
+    font-size: 1.15rem;
+    text-transform: capitalize;
+    opacity: .9;
+}
+
+.weather-info {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.weather-info p {
+    background: rgba(255, 255, 255, .15);
+    padding: 14px;
+    border-radius: 15px;
+    font-size: .95rem;
+    font-weight: 500;
+}
+
+.weather-info p {
+    transition: .3s;
+}
+
+.weather-info p:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, .22);
+}
+
+/* AQI Card */
+.aqi-card {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.aqi-card h2 {
+    margin-bottom: 18px;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.aqi-card p {
+    margin: 10px 0;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.aqi-card p:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.22);
+}
+
+.good {
+    background: #2ecc71 !important;
+}
+
+.fair {
+    background: #f1c40f !important;
+    color: black;
+}
+
+.moderate {
+    background: #e67e22 !important;
+}
+
+.poor {
+    background: #e74c3c !important;
+}
+
+.very-poor {
+    background: #8e44ad !important;
+}
+
+/* Mobile */
+@media (max-width:500px) {
+
+    .container {
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .container h1 {
+        font-size: 1.6rem;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    #temperature {
+        font-size: 2.5rem;
+    }
+
+    .weather-info {
+        grid-template-columns: 1fr;
+    }
+
+    .aqi-card {
+        padding: 15px;
+    }
+
+    .aqi-card h2 {
+        font-size: 1.3rem;
+    }
+
+    .aqi-card p {
+        font-size: 0.95rem;
+    }
+}
+
+.container {
+    animation: fade .6s ease;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#forecast-container {
+    margin-top: 30px;
+    color: white;
+}
+
+#forecast-cards {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.forecast-card {
+    width: 110px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.forecast-card img {
+    width: 60px;
+    height: 60px;
+}
+
+.forecast-card h4 {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.forecast-card p {
+    margin: 4px 0;
+}
+
+#hourly-container {
+    margin-top: 30px;
+    color: white;
+}
+
+#hourly-cards {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 0;
+    scrollbar-width: thin;
+}
+
+.hour-card {
+    min-width: 110px;
+    padding: 15px;
+    background: rgba(255,255,255,.15);
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: .3s;
+}
+
+.hour-card:hover {
+    transform: translateY(-5px);
+}
+
+.hour-card img {
+    width: 55px;
+    height: 55px;
+}
+
+.hour-card p {
+    margin-top: 6px;
+}
+
+#suggestions{
+    position: absolute;
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    margin-top: 5px;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.suggestion{
+    padding:12px;
+    cursor:pointer;
+    color:black;
+}
+
+.suggestion:hover{
+    background:#f2f2f2;
+}
+
+.search-box{
+    position:relative;
+}
+.search-wrapper{
+    position: relative;
+    width: 100%;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+}
+
+#suggestions{
+    position:absolute;
+    top:100%;
+    left:0;
+    width:100%;
+    background:white;
+    border-radius:12px;
+    margin-top:6px;
+    overflow:hidden;
+    z-index:9999;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.suggestion{
+    padding:12px;
+    cursor:pointer;
+    color:black;
+}
+
+.suggestion:hover{
+    background:#f3f3f3;
+}
